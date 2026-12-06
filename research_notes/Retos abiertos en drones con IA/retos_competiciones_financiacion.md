@@ -93,7 +93,7 @@ Los grandes retos de 2024–2026 ya han terminado (XPRIZE Rainforest 2024, MBZIR
 - La web solo dice «The next MBZIRC is coming soon!», sin fecha — [mbzirc.com](https://www.mbzirc.com/) **[sin verificar]**
 
 **Otros**
-- Un único medio de baja calidad habla de un premio XPRIZE de 5 M$ con Google para vehículos terrestres todoterreno (marzo de 2026); **no está verificado y no es de drones** — [news-articles.net](https://science-technology.news-articles.net/content/2026/03/19/google-xprize-launch-5m-autonomous-vehicle-competition.html)
+- (El supuesto «XPRIZE de 5 M$ con Google para vehículos terrestres todoterreno» se ha movido a «Gaps»: es dudoso; ver allí.)
 
 ### Inferences
 - **Abiertos o con convocatoria probable en 2027+:**
@@ -109,6 +109,7 @@ Los grandes retos de 2024–2026 ya han terminado (XPRIZE Rainforest 2024, MBZIR
 - En la verificación del 2026-12-06 ya se abrieron xprize.org y darpa.mil (resultados en «Cited Findings»). a2rl.io sigue inaccesible, así que las cifras de A2RL temporada 2, Anduril AI Grand Prix y MBZIRC siguen dependiendo del buscador.
 - Resultado de la final del Anduril AI Grand Prix (7–11-12-2026): posterior a la fecha de corte.
 - A2RL temporada 3, próximo MBZIRC y nuevos retos DARPA o XPRIZE con drones para 2027–2028: no se encontró nada.
+- Referencia dudosa, movida desde «Cited Findings»: un único medio de baja calidad ([news-articles.net](https://science-technology.news-articles.net/content/2026/03/19/google-xprize-launch-5m-autonomous-vehicle-competition.html)) habla de un XPRIZE de 5 M$ con Google para vehículos terrestres todoterreno (marzo de 2026). La lista de competiciones de xprize.org consultada el 2026-12-06 no incluye ningún premio de vehículos autónomos. El único XPRIZE activo de 5 M$ con Google es *XPRIZE Quantum Applications* (Google Quantum AI), así que la noticia probablemente es errónea. Además, no es de drones. **[sin verificar; probablemente erróneo]**
 - ~~En qué *track* recibió Bristol los 500 000 $~~. Casi resuelto: con los datos de XPRIZE debe de ser el 3.er puesto de AURA Foresight en el Track B; que Bristol forme parte de AURA no está confirmado en xprize.org. Qué hicieron los equipos del Track A: XPRIZE da una frase por equipo (ver «Cited Findings»).
 - Elegibilidad de equipos no estadounidenses en DARPA Triage: UAS-DTU cobró 300 000 $ en la final; que sea un equipo de la India no figura en darpa.mil.
 - ~~Contradicción entre las dos páginas de DARPA Triage~~. Resuelto: una página da la final de 2026 (*Technical capabilities*) y la otra el Challenge Event 2 de 2025 (ver «Cited Findings»).
@@ -328,3 +329,70 @@ En esta sesión solo se pudo verificar la actividad reciente de **MAVLab (TU Del
 ### Gaps
 - Trabajo de 2025–2026 de UZH RPG, ETH ASL, MIT (ACL, SPARK…), UPenn GRASP, Caltech (CAST/ARCL), HKU MaRS, ZJU FAST Lab y KTH: **no verificado** (presupuesto de búsqueda agotado). Hay que completarlo con búsquedas en sus webs y en papers recientes antes de recomendarlos con datos concretos.
 - Programas de estancias (mención internacional, ayudas EST de la AEI, Erasmus+ prácticas de doctorado) y su compatibilidad con cada laboratorio: no investigados.
+
+## Registro de verificación (2026-12-06)
+
+**Cómo se comprobó.**
+- XPRIZE: en xprize.org se leyeron la página de Wildfire (bases y reparto de los 11 M$), el anuncio de los finalistas del Track B (29-01-2026), el resumen de las finales en Nenana (junio de 2026), la página de premiados (23-09-2026) y la nota del ganador de Rainforest (18-11-2024).
+- DARPA: en darpa.mil se leyeron la noticia de resultados de Triage (16-11-2026), las páginas Finals y Results (*resources*) de Triage, el *scoreboard* de Lift (DLC-1) y la noticia de premios de Lift.
+- Artículos: se comprobaron con la API de arXiv (incluido el texto completo de MonoRace), Crossref y OpenAlex.
+- No eran accesibles a2rl.io, la prensa, las webs de las competiciones universitarias, la Comisión Europea, EURAXESS, ERC, SESAR, Xunta, INTA, CATEC ni las universidades. Todo lo que depende de ellas queda **[sin verificar]**.
+
+**Verificado (unos 22 elementos).**
+- XPRIZE Wildfire:
+  - Bases: 11 M$ (7 M$ en grandes premios, 3 M$ en hitos y 1 M$ de bonus) y 3,5 M$ previstos para el ganador de cada *track*.
+  - Los cinco finalistas del 29-01-2026 y la descripción de Anduril (Sentry y Ghost-X).
+  - La final de junio de 2026 en Nenana: dos semanas, 1 000 km², 10 minutos, fuegos señuelo y solo tres finalistas presentes.
+  - Premios del 23-09-2026 (4,55 M$ en total): Anduril, 1,2 M$ más 1 M$ de bonus; Dryad, 800 000 $; AURA Foresight, 500 000 $.
+  - Track A: 1,05 M$ entre cinco equipos; SIRIUS, 500 000 $.
+  - El gran premio de 3,5 M$ no se concedió completo.
+- XPRIZE Rainforest: fechas, lugar, los cuatro premiados con sus cantidades, y las más de 250 especies y 700 taxones de Limelight.
+- DARPA Triage:
+  - Final terminada el 13-11-2026 y resultados publicados el 16-11-2026.
+  - Systems: RoboScout, 1,5 M$; DART, 500 000 $. Data: Disruptors, 1 M$; OCA-SENTINEL, 300 000 $.
+  - *Technical capabilities*: UAS-DTU, 300 000 $; Guardian Angel, 150 000 $. Más los premios por prueba concreta.
+- DARPA Lift:
+  - Terminó el 9-08-2026 en el National Museum of the U.S. Air Force; 489 solicitudes, 225 equipos válidos y 132 invitados.
+  - AVIDrone: 29 lb y 112 lb, 3,84:1, 1,25 M$. MTech Operations y Xtreme Aerial Concepts, 2.º y 3.º.
+  - DefendTex: 9,63:1 sin ronda puntuada y 500 000 $ en la categoría subjetiva.
+  - La regla de la mitad del premio por quedarse por debajo de 4:1.
+- Artículos:
+  - CERBERUS (*Field Robotics* 4:249–312, 2024, revisado por pares).
+  - MonoRace (*Science Robotics* 11(119), eaee9250, 2026, revisado por pares; *preprint* arXiv 2601.15222), con sus cifras: 28,23 m/s, 16,56 s, 11 puertas de 1,5 m, G&CNet a 500 Hz y PnP con dos puertas.
+  - Aerostack2 (arXiv 2303.18237, *preprint*).
+  - Referencia de Swift (Kaufmann et al., *Nature* 2023), tomada de la bibliografía de MonoRace.
+- A2RL temporada 1: fecha (11–12 de abril de 2025), cámara *rolling shutter* única con IMU, Jetson Orin NX y bolsa de 1 M$, según el *preprint* de MonoRace.
+
+**Corregido.**
+- DARPA Triage: la supuesta «contradicción» entre las páginas Finals y Results no existía. Finals da la categoría *Technical capabilities* de la final de 2026 (UAS-DTU y Guardian Angel). Results da el Challenge Event 2 de 2025 (Coordinated Robotics y UAS-DTU). Además, la categoría de «plataformas autónomas» de la final es la que ganaron RoboScout y DART.
+- DARPA Lift: el premio de AVIDrone (1,25 M$) es la mitad del premio completo, según las reglas. Las dos versiones de la prensa eran compatibles.
+- DARPA Lift: el peso y la carga son 29 lb y 112 lb (≈13,2 kg y ≈50,8 kg), no 13,3 kg y 51 kg.
+- DARPA Lift: DefendTex «no completó una ronda puntuada», no «el recorrido», y recibió 500 000 $.
+- XPRIZE Wildfire:
+  - Lo de Dryad (800 000 $) ya no es solo una afirmación de la empresa; lo confirma XPRIZE.
+  - En la final solo compitieron tres finalistas, no los cinco anunciados.
+  - El Track B repartió 2,5 M$ entre puestos, más 1 M$ de bonus.
+- MonoRace: se añaden los datos de la publicación en *Science Robotics* (título distinto del de arXiv).
+- CERBERUS: se añade la versión publicada (antes «no se pudo leer»).
+- Swift: se precisa que usaba odometría visual-inercial estéreo y supervisión de captura de movimiento.
+- Inferencias: se matiza que en XPRIZE Wildfire el umbral de detección de 10 minutos lo cumplió AURA Foresight según XPRIZE, y que lo de la supresión es una explicación de la prensa.
+- Gaps: se resuelve la contradicción de DARPA y queda casi resuelto el *track* del premio de Bristol (con toda probabilidad, AURA Foresight en el Track B).
+
+**Sigue sin verificar (unos 60 elementos).**
+- Sección 1, explicaciones de prensa:
+  - XPRIZE Wildfire: que nadie suprimiera del todo el fuego y que Anduril repitiera la prueba.
+  - La composición de AURA (Sheffield, Bristol y Fire Foresight).
+  - Los usos del dron de Limelight citados por la prensa (balsas, lidar, muestras de agua).
+- Sección 1, DARPA Triage: fecha de inicio de la final (5 de noviembre); afiliación de RoboScout a la University of Maryland y su enfoque (UAV más Spot, revaluación de víctimas); procedencia india de UAS-DTU.
+- Sección 1, DARPA Lift: fecha de inicio (4 de agosto); «más de 70 equipos»; nombre «Katana» y «rotor único».
+- Sección 1, carreras y otros retos:
+  - A2RL temporada 1: 14 equipos y prohibición explícita de LiDAR, estéreo y GPS.
+  - A2RL temporada 2 entera; CVAR-UPM 2.º en la Silver Race; A2RL temporada 3.
+  - Anduril AI Grand Prix entero; MBZIRC; el supuesto XPRIZE de Google, movido a «Gaps» como probablemente erróneo.
+- Secciones 2, 3 y 4 enteras (salvo Aerostack2):
+  - IMAV, SUAS, IMechE, Air Cargo Challenge, Leonardo, SAFMC, ICRA, IROS, ELROB, EnRicH y ERF.
+  - Horizon Europe Cluster 3, MSCA PF y DN, ERC StG, SESAR y euROBIN.
+  - CIAR, Civil UAVs Initiative, Iniciativa Estratégica, CAG, UVigo, Pladiga, Centinela Gallego, DroneSafeBox, Marine Instruments, CATEC, GRVC y CVAR-UPM (A2RL).
+- Sección 5: TII Racing y resultados de A2RL 2026; *keynote* de ICRA 2026; trabajo reciente de UZH RPG y de los demás laboratorios.
+
+**Referencias inexistentes o erróneas.** No se encontró ninguna referencia inventada. Errores corregidos: la falsa contradicción de DARPA Triage (era una mala lectura de dos eventos distintos), el peso y la carga de AVIDrone en kilos, la descripción del resultado de DefendTex y el reparto del Track B de XPRIZE Wildfire. El «XPRIZE de 5 M$ con Google para vehículos todoterreno» se ha movido a «Gaps» como probablemente erróneo. La página de competiciones de xprize.org no tiene ningún premio de vehículos autónomos; el único XPRIZE activo de 5 M$ con Google es *XPRIZE Quantum Applications* (Google Quantum AI).
